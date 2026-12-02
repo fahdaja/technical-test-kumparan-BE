@@ -1,0 +1,17 @@
+# Environment files
+.env
+
+# Compiled Go binaries
+/api
+/seeder
+*.exe
+*.out
+*.test
+
+# Coverage
+coverage.out
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
